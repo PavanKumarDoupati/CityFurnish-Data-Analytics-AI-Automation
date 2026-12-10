@@ -82,6 +82,20 @@ The dashboard consists of three pages:
 
 The dashboard includes ten business KPIs covering revenue, operations and customer health.
 
+## Dashboard Preview
+
+### Executive Overview
+
+![Executive Overview](Screenshots/Part_4_KPI_Dashboard/Executive_Overview.png)
+
+### Customer and Payment Analysis
+
+![Customer Analysis](Screenshots/Part_4_KPI_Dashboard/Customer_Payment_Analysis.png)
+
+### Demand Forecast
+
+![Demand Forecast](Screenshots/Part_4_KPI_Dashboard/Demand_Forecast.png)
+
 ### 5. AI-Native Automation
 
 The automation prototype integrates SQL Server, Python and Ollama to calculate weekly business KPIs and generate AI-assisted executive reports.
