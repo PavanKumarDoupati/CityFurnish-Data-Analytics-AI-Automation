@@ -1,0 +1,5 @@
+﻿age_group,total_attempts,failed_payments,failed_amount,failure_rate
+months 1-2,1064,123,124077.00,11.560000000000
+months 3-5,663,80,74320.00,12.070000000000
+month 0,403,24,24276.00,5.960000000000
+month 6+,25,1,499.00,4.000000000000

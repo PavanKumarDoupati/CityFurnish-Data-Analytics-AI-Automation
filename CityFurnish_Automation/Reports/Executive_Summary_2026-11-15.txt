@@ -1,0 +1,36 @@
+CITYFURNISH - WEEKLY BUSINESS REVIEW
+==================================================
+Reporting start: 2026-11-09
+Reporting end: 2026-11-15
+Generation mode: Local AI - Ollama Qwen 2.5
+
+WEEKLY BUSINESS KPIs
+--------------------------------------------------
+Collected Revenue: INR 28,974.00
+Failed Payment Value: INR 5,496.00
+Payment Success Rate: 86.67%
+Wow Revenue Growth: -4.28%
+New Rentals: 0
+Active Rentals: 237
+Rental Closures: 19
+Post Closure Payment Rate: 36.67%
+New Customers: 0
+Paying Customers: 25
+
+DATA QUALITY WARNINGS
+--------------------------------------------------
+- Reporting cutoff inferred from payment dates. Source coverage has not been independently confirmed.
+- No recent rental starts recorded. Verify rental export completeness.
+
+RECOMMENDED BUSINESS ACTIONS
+--------------------------------------------------
+1. Reconcile failed payments against invoices and identify eligible recovery cases.
+2. Investigate weekly revenue changes.
+3. Review rental closures and renewal opportunities.
+
+IMPORTANT LIMITATIONS
+Failed payment amounts are not confirmed debt.
+Missing rental starts may indicate incomplete data.
+Numerical values originate from SQL results.
+
+END OF REPORT

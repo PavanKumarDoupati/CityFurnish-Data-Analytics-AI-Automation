@@ -1,0 +1,4 @@
+Model,MAE,RMSE,WAPE
+Moving Average,8.0,8.0,N/A
+Linear Regression,13.37,13.37,N/A
+Naive Forecast,1.0,1.0,N/A

@@ -1,0 +1,25 @@
+{
+    "validation_status": "passed",
+    "source": "CityFurnish_Assessment",
+    "metrics": {
+        "week_start": "2026-11-09",
+        "week_end": "2026-11-15",
+        "collected_revenue": 28974.0,
+        "failed_payment_value": 5496.0,
+        "payment_success_rate": 86.67,
+        "wow_revenue_growth": -4.28,
+        "new_rentals": 0,
+        "active_rentals": 237,
+        "rental_closures": 19,
+        "post_closure_payment_rate": 36.67,
+        "new_customers": 0,
+        "paying_customers": 25
+    },
+    "warnings": [
+        "Reporting cutoff inferred from payment dates. Source coverage has not been independently confirmed.",
+        "No recent rental starts recorded. Verify rental export completeness."
+    ],
+    "last_payment_date": "2026-11-15",
+    "last_rental_start": "2026-10-12",
+    "reporting_basis": "Latest available payment data"
+}

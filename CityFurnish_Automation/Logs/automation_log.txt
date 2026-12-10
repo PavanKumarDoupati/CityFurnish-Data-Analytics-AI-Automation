@@ -1,0 +1,698 @@
+
+========================================
+Automation started: 09/12/2026  2:22:28.78
+========================================
+Step 1: Generating weekly SQL KPIs
+Database connected successfully
+Latest payment date: 2026-11-15
+Reporting start: 2026-11-09
+Reporting end: 2026-11-15
+
+Weekly Business KPIs
+week_start : 2026-11-09
+week_end : 2026-11-15
+collected_revenue : 28974.0
+failed_payment_value : 5496.0
+payment_success_rate : 86.67
+wow_revenue_growth : -4.28
+new_rentals : 0
+active_rentals : 237
+rental_closures : 19
+post_closure_payment_rate : 36.67
+new_customers : 0
+paying_customers : 25
+
+Starting data validation...
+Payment count validation passed
+Financial reconciliation passed
+Duplicate payment validation passed
+Master view reconciliation passed
+Payment success rate validation passed
+WARNING: Reporting cutoff inferred from payment dates. Source coverage has not been independently confirmed.
+WARNING: No recent rental starts recorded. Verify rental export completeness.
+
+All implemented KPI checks passed
+Database connection closed
+CSV report created: C:\Users\user\OneDrive\Desktop\CityFurnish_Automation\Reports\Weekly_KPIs_2026-11-15.csv
+JSON report created: C:\Users\user\OneDrive\Desktop\CityFurnish_Automation\Reports\Weekly_KPIs_2026-11-15.json
+
+Automation completed successfully!
+Step 2: Generating AI executive summary
+Reading: Weekly_KPIs_2026-11-15.json
+KPI validation status: PASSED
+Generating local AI recommendations...
+
+Raw AI response:
+{
+    "action_ids": [
+        "PAYMENT_RECOVERY",
+        "REVENUE_REVIEW",
+        "RENTAL_RENEWAL"
+    ]
+}
+AI response validation passed
+
+CITYFURNISH - WEEKLY BUSINESS REVIEW
+==================================================
+Reporting start: 2026-11-09
+Reporting end: 2026-11-15
+Generation mode: Local AI - Ollama Qwen 2.5
+
+WEEKLY BUSINESS KPIs
+--------------------------------------------------
+Collected Revenue: INR 28,974.00
+Failed Payment Value: INR 5,496.00
+Payment Success Rate: 86.67%
+Wow Revenue Growth: -4.28%
+New Rentals: 0
+Active Rentals: 237
+Rental Closures: 19
+Post Closure Payment Rate: 36.67%
+New Customers: 0
+Paying Customers: 25
+
+DATA QUALITY WARNINGS
+--------------------------------------------------
+- Reporting cutoff inferred from payment dates. Source coverage has not been independently confirmed.
+- No recent rental starts recorded. Verify rental export completeness.
+
+RECOMMENDED BUSINESS ACTIONS
+--------------------------------------------------
+1. Reconcile failed payments against invoices and identify eligible recovery cases.
+2. Investigate weekly revenue changes.
+3. Review rental closures and renewal opportunities.
+
+IMPORTANT LIMITATIONS
+Failed payment amounts are not confirmed debt.
+Missing rental starts may indicate incomplete data.
+Numerical values originate from SQL results.
+
+END OF REPORT
+
+Report saved: C:\Users\user\OneDrive\Desktop\CityFurnish_Automation\Reports\Executive_Summary_2026-11-15.txt
+Summary generation completed successfully
+Automation finished: 09/12/2026  2:22:49.54
+
+========================================
+Automation started: 09/12/2026  2:33:09.46
+========================================
+Step 1: Generating weekly SQL KPIs
+Database connected successfully
+Latest payment date: 2026-11-15
+Reporting start: 2026-11-09
+Reporting end: 2026-11-15
+
+Weekly Business KPIs
+week_start : 2026-11-09
+week_end : 2026-11-15
+collected_revenue : 28974.0
+failed_payment_value : 5496.0
+payment_success_rate : 86.67
+wow_revenue_growth : -4.28
+new_rentals : 0
+active_rentals : 237
+rental_closures : 19
+post_closure_payment_rate : 36.67
+new_customers : 0
+paying_customers : 25
+
+Starting data validation...
+Payment count validation passed
+Financial reconciliation passed
+Duplicate payment validation passed
+Master view reconciliation passed
+Payment success rate validation passed
+WARNING: Reporting cutoff inferred from payment dates. Source coverage has not been independently confirmed.
+WARNING: No recent rental starts recorded. Verify rental export completeness.
+
+All implemented KPI checks passed
+Database connection closed
+CSV report created: C:\Users\user\OneDrive\Desktop\CityFurnish_Automation\Reports\Weekly_KPIs_2026-11-15.csv
+JSON report created: C:\Users\user\OneDrive\Desktop\CityFurnish_Automation\Reports\Weekly_KPIs_2026-11-15.json
+
+Automation completed successfully!
+Step 2: Generating AI executive summary
+
+========================================
+Automation started: 09/12/2026  2:33:48.39
+========================================
+Step 1: Generating weekly SQL KPIs
+Database connected successfully
+Latest payment date: 2026-11-15
+Reporting start: 2026-11-09
+Reporting end: 2026-11-15
+
+Weekly Business KPIs
+week_start : 2026-11-09
+week_end : 2026-11-15
+collected_revenue : 28974.0
+failed_payment_value : 5496.0
+payment_success_rate : 86.67
+wow_revenue_growth : -4.28
+new_rentals : 0
+active_rentals : 237
+rental_closures : 19
+post_closure_payment_rate : 36.67
+new_customers : 0
+paying_customers : 25
+
+Starting data validation...
+Payment count validation passed
+Financial reconciliation passed
+Duplicate payment validation passed
+Master view reconciliation passed
+Payment success rate validation passed
+WARNING: Reporting cutoff inferred from payment dates. Source coverage has not been independently confirmed.
+WARNING: No recent rental starts recorded. Verify rental export completeness.
+
+All implemented KPI checks passed
+Database connection closed
+CSV report created: C:\Users\user\OneDrive\Desktop\CityFurnish_Automation\Reports\Weekly_KPIs_2026-11-15.csv
+JSON report created: C:\Users\user\OneDrive\Desktop\CityFurnish_Automation\Reports\Weekly_KPIs_2026-11-15.json
+
+Automation completed successfully!
+Step 2: Generating AI executive summary
+Reading: Weekly_KPIs_2026-11-15.json
+KPI validation status: PASSED
+Generating local AI recommendations...
+
+Raw AI response:
+{
+    "action_ids": [
+        "PAYMENT_RECOVERY",
+        "REVENUE_REVIEW",
+        "RENTAL_RENEWAL"
+    ]
+}
+AI response validation passed
+
+CITYFURNISH - WEEKLY BUSINESS REVIEW
+==================================================
+Reporting start: 2026-11-09
+Reporting end: 2026-11-15
+Generation mode: Local AI - Ollama Qwen 2.5
+
+WEEKLY BUSINESS KPIs
+--------------------------------------------------
+Collected Revenue: INR 28,974.00
+Failed Payment Value: INR 5,496.00
+Payment Success Rate: 86.67%
+Wow Revenue Growth: -4.28%
+New Rentals: 0
+Active Rentals: 237
+Rental Closures: 19
+Post Closure Payment Rate: 36.67%
+New Customers: 0
+Paying Customers: 25
+
+DATA QUALITY WARNINGS
+--------------------------------------------------
+- Reporting cutoff inferred from payment dates. Source coverage has not been independently confirmed.
+- No recent rental starts recorded. Verify rental export completeness.
+
+RECOMMENDED BUSINESS ACTIONS
+--------------------------------------------------
+1. Reconcile failed payments against invoices and identify eligible recovery cases.
+2. Investigate weekly revenue changes.
+3. Review rental closures and renewal opportunities.
+
+IMPORTANT LIMITATIONS
+Failed payment amounts are not confirmed debt.
+Missing rental starts may indicate incomplete data.
+Numerical values originate from SQL results.
+
+END OF REPORT
+
+Report saved: C:\Users\user\OneDrive\Desktop\CityFurnish_Automation\Reports\Executive_Summary_2026-11-15.txt
+Summary generation completed successfully
+Automation finished: 09/12/2026  2:34:05.88
+
+========================================
+Automation started: 09/12/2026  2:36:19.19
+========================================
+Step 1: Generating weekly SQL KPIs
+Database connected successfully
+Latest payment date: 2026-11-15
+Reporting start: 2026-11-09
+Reporting end: 2026-11-15
+
+Weekly Business KPIs
+week_start : 2026-11-09
+week_end : 2026-11-15
+collected_revenue : 28974.0
+failed_payment_value : 5496.0
+payment_success_rate : 86.67
+wow_revenue_growth : -4.28
+new_rentals : 0
+active_rentals : 237
+rental_closures : 19
+post_closure_payment_rate : 36.67
+new_customers : 0
+paying_customers : 25
+
+Starting data validation...
+Payment count validation passed
+Financial reconciliation passed
+Duplicate payment validation passed
+Master view reconciliation passed
+Payment success rate validation passed
+WARNING: Reporting cutoff inferred from payment dates. Source coverage has not been independently confirmed.
+WARNING: No recent rental starts recorded. Verify rental export completeness.
+
+All implemented KPI checks passed
+Database connection closed
+CSV report created: C:\Users\user\OneDrive\Desktop\CityFurnish_Automation\Reports\Weekly_KPIs_2026-11-15.csv
+JSON report created: C:\Users\user\OneDrive\Desktop\CityFurnish_Automation\Reports\Weekly_KPIs_2026-11-15.json
+
+Automation completed successfully!
+Step 2: Generating AI executive summary
+Reading: Weekly_KPIs_2026-11-15.json
+KPI validation status: PASSED
+Generating local AI recommendations...
+
+Raw AI response:
+{
+    "action_ids": [
+        "PAYMENT_RECOVERY",
+        "REVENUE_REVIEW",
+        "RENTAL_RENEWAL"
+    ]
+}
+AI response validation passed
+
+CITYFURNISH - WEEKLY BUSINESS REVIEW
+==================================================
+Reporting start: 2026-11-09
+Reporting end: 2026-11-15
+Generation mode: Local AI - Ollama Qwen 2.5
+
+WEEKLY BUSINESS KPIs
+--------------------------------------------------
+Collected Revenue: INR 28,974.00
+Failed Payment Value: INR 5,496.00
+Payment Success Rate: 86.67%
+Wow Revenue Growth: -4.28%
+New Rentals: 0
+Active Rentals: 237
+Rental Closures: 19
+Post Closure Payment Rate: 36.67%
+New Customers: 0
+Paying Customers: 25
+
+DATA QUALITY WARNINGS
+--------------------------------------------------
+- Reporting cutoff inferred from payment dates. Source coverage has not been independently confirmed.
+- No recent rental starts recorded. Verify rental export completeness.
+
+RECOMMENDED BUSINESS ACTIONS
+--------------------------------------------------
+1. Reconcile failed payments against invoices and identify eligible recovery cases.
+2. Investigate weekly revenue changes.
+3. Review rental closures and renewal opportunities.
+
+IMPORTANT LIMITATIONS
+Failed payment amounts are not confirmed debt.
+Missing rental starts may indicate incomplete data.
+Numerical values originate from SQL results.
+
+END OF REPORT
+
+Report saved: C:\Users\user\OneDrive\Desktop\CityFurnish_Automation\Reports\Executive_Summary_2026-11-15.txt
+Summary generation completed successfully
+Automation finished: 09/12/2026  2:36:27.40
+
+========================================
+Automation started: 09/12/2026  2:39:38.20
+========================================
+Step 1: Generating weekly SQL KPIs
+Database connected successfully
+Latest payment date: 2026-11-15
+Reporting start: 2026-11-09
+Reporting end: 2026-11-15
+
+Weekly Business KPIs
+week_start : 2026-11-09
+week_end : 2026-11-15
+collected_revenue : 28974.0
+failed_payment_value : 5496.0
+payment_success_rate : 86.67
+wow_revenue_growth : -4.28
+new_rentals : 0
+active_rentals : 237
+rental_closures : 19
+post_closure_payment_rate : 36.67
+new_customers : 0
+paying_customers : 25
+
+Starting data validation...
+Payment count validation passed
+Financial reconciliation passed
+Duplicate payment validation passed
+Master view reconciliation passed
+Payment success rate validation passed
+WARNING: Reporting cutoff inferred from payment dates. Source coverage has not been independently confirmed.
+WARNING: No recent rental starts recorded. Verify rental export completeness.
+
+All implemented KPI checks passed
+Database connection closed
+CSV report created: C:\Users\user\OneDrive\Desktop\CityFurnish_Automation\Reports\Weekly_KPIs_2026-11-15.csv
+JSON report created: C:\Users\user\OneDrive\Desktop\CityFurnish_Automation\Reports\Weekly_KPIs_2026-11-15.json
+
+Automation completed successfully!
+Step 2: Generating AI executive summary
+Reading: Weekly_KPIs_2026-11-15.json
+KPI validation status: PASSED
+Generating local AI recommendations...
+
+Raw AI response:
+{
+    "action_ids": [
+        "PAYMENT_RECOVERY",
+        "REVENUE_REVIEW",
+        "RENTAL_RENEWAL"
+    ]
+}
+AI response validation passed
+
+CITYFURNISH - WEEKLY BUSINESS REVIEW
+==================================================
+Reporting start: 2026-11-09
+Reporting end: 2026-11-15
+Generation mode: Local AI - Ollama Qwen 2.5
+
+WEEKLY BUSINESS KPIs
+--------------------------------------------------
+Collected Revenue: INR 28,974.00
+Failed Payment Value: INR 5,496.00
+Payment Success Rate: 86.67%
+Wow Revenue Growth: -4.28%
+New Rentals: 0
+Active Rentals: 237
+Rental Closures: 19
+Post Closure Payment Rate: 36.67%
+New Customers: 0
+Paying Customers: 25
+
+DATA QUALITY WARNINGS
+--------------------------------------------------
+- Reporting cutoff inferred from payment dates. Source coverage has not been independently confirmed.
+- No recent rental starts recorded. Verify rental export completeness.
+
+RECOMMENDED BUSINESS ACTIONS
+--------------------------------------------------
+1. Reconcile failed payments against invoices and identify eligible recovery cases.
+2. Investigate weekly revenue changes.
+3. Review rental closures and renewal opportunities.
+
+IMPORTANT LIMITATIONS
+Failed payment amounts are not confirmed debt.
+Missing rental starts may indicate incomplete data.
+Numerical values originate from SQL results.
+
+END OF REPORT
+
+Report saved: C:\Users\user\OneDrive\Desktop\CityFurnish_Automation\Reports\Executive_Summary_2026-11-15.txt
+Summary generation completed successfully
+Automation finished: 09/12/2026  2:39:50.37
+
+========================================
+Automation started: 09/12/2026  2:40:31.59
+========================================
+Step 1: Generating weekly SQL KPIs
+Database connected successfully
+Latest payment date: 2026-11-15
+Reporting start: 2026-11-09
+Reporting end: 2026-11-15
+
+Weekly Business KPIs
+week_start : 2026-11-09
+week_end : 2026-11-15
+collected_revenue : 28974.0
+failed_payment_value : 5496.0
+payment_success_rate : 86.67
+wow_revenue_growth : -4.28
+new_rentals : 0
+active_rentals : 237
+rental_closures : 19
+post_closure_payment_rate : 36.67
+new_customers : 0
+paying_customers : 25
+
+Starting data validation...
+Payment count validation passed
+Financial reconciliation passed
+Duplicate payment validation passed
+Master view reconciliation passed
+Payment success rate validation passed
+WARNING: Reporting cutoff inferred from payment dates. Source coverage has not been independently confirmed.
+WARNING: No recent rental starts recorded. Verify rental export completeness.
+
+All implemented KPI checks passed
+Database connection closed
+CSV report created: C:\Users\user\OneDrive\Desktop\CityFurnish_Automation\Reports\Weekly_KPIs_2026-11-15.csv
+JSON report created: C:\Users\user\OneDrive\Desktop\CityFurnish_Automation\Reports\Weekly_KPIs_2026-11-15.json
+
+Automation completed successfully!
+Step 2: Generating AI executive summary
+Reading: Weekly_KPIs_2026-11-15.json
+KPI validation status: PASSED
+Generating local AI recommendations...
+
+Raw AI response:
+{
+    "action_ids": [
+        "PAYMENT_RECOVERY",
+        "REVENUE_REVIEW",
+        "RENTAL_RENEWAL"
+    ]
+}
+AI response validation passed
+
+CITYFURNISH - WEEKLY BUSINESS REVIEW
+==================================================
+Reporting start: 2026-11-09
+Reporting end: 2026-11-15
+Generation mode: Local AI - Ollama Qwen 2.5
+
+WEEKLY BUSINESS KPIs
+--------------------------------------------------
+Collected Revenue: INR 28,974.00
+Failed Payment Value: INR 5,496.00
+Payment Success Rate: 86.67%
+Wow Revenue Growth: -4.28%
+New Rentals: 0
+Active Rentals: 237
+Rental Closures: 19
+Post Closure Payment Rate: 36.67%
+New Customers: 0
+Paying Customers: 25
+
+DATA QUALITY WARNINGS
+--------------------------------------------------
+- Reporting cutoff inferred from payment dates. Source coverage has not been independently confirmed.
+- No recent rental starts recorded. Verify rental export completeness.
+
+RECOMMENDED BUSINESS ACTIONS
+--------------------------------------------------
+1. Reconcile failed payments against invoices and identify eligible recovery cases.
+2. Investigate weekly revenue changes.
+3. Review rental closures and renewal opportunities.
+
+IMPORTANT LIMITATIONS
+Failed payment amounts are not confirmed debt.
+Missing rental starts may indicate incomplete data.
+Numerical values originate from SQL results.
+
+END OF REPORT
+
+Report saved: C:\Users\user\OneDrive\Desktop\CityFurnish_Automation\Reports\Executive_Summary_2026-11-15.txt
+Summary generation completed successfully
+Automation finished: 09/12/2026  2:40:43.06
+
+========================================
+Automation started: 09/12/2026 19:43:51.88
+========================================
+Step 1: Generating weekly SQL KPIs
+Database connected successfully
+Latest payment date: 2026-11-15
+Reporting start: 2026-11-09
+Reporting end: 2026-11-15
+
+Weekly Business KPIs
+week_start : 2026-11-09
+week_end : 2026-11-15
+collected_revenue : 28974.0
+failed_payment_value : 5496.0
+payment_success_rate : 86.67
+wow_revenue_growth : -4.28
+new_rentals : 0
+active_rentals : 237
+rental_closures : 19
+post_closure_payment_rate : 36.67
+new_customers : 0
+paying_customers : 25
+
+Starting data validation...
+Payment count validation passed
+Financial reconciliation passed
+Duplicate payment validation passed
+Master view reconciliation passed
+Payment success rate validation passed
+WARNING: Reporting cutoff inferred from payment dates. Source coverage has not been independently confirmed.
+WARNING: No recent rental starts recorded. Verify rental export completeness.
+
+All implemented KPI checks passed
+Database connection closed
+CSV report created: C:\Users\user\OneDrive\Desktop\CityFurnish_Automation\Reports\Weekly_KPIs_2026-11-15.csv
+JSON report created: C:\Users\user\OneDrive\Desktop\CityFurnish_Automation\Reports\Weekly_KPIs_2026-11-15.json
+
+Automation completed successfully!
+Step 2: Generating AI executive summary
+Reading: Weekly_KPIs_2026-11-15.json
+KPI validation status: PASSED
+Generating local AI recommendations...
+
+Raw AI response:
+{
+    "action_ids": [
+        "PAYMENT_RECOVERY",
+        "REVENUE_REVIEW",
+        "RENTAL_RENEWAL"
+    ]
+}
+AI response validation passed
+
+CITYFURNISH - WEEKLY BUSINESS REVIEW
+==================================================
+Reporting start: 2026-11-09
+Reporting end: 2026-11-15
+Generation mode: Local AI - Ollama Qwen 2.5
+
+WEEKLY BUSINESS KPIs
+--------------------------------------------------
+Collected Revenue: INR 28,974.00
+Failed Payment Value: INR 5,496.00
+Payment Success Rate: 86.67%
+Wow Revenue Growth: -4.28%
+New Rentals: 0
+Active Rentals: 237
+Rental Closures: 19
+Post Closure Payment Rate: 36.67%
+New Customers: 0
+Paying Customers: 25
+
+DATA QUALITY WARNINGS
+--------------------------------------------------
+- Reporting cutoff inferred from payment dates. Source coverage has not been independently confirmed.
+- No recent rental starts recorded. Verify rental export completeness.
+
+RECOMMENDED BUSINESS ACTIONS
+--------------------------------------------------
+1. Reconcile failed payments against invoices and identify eligible recovery cases.
+2. Investigate weekly revenue changes.
+3. Review rental closures and renewal opportunities.
+
+IMPORTANT LIMITATIONS
+Failed payment amounts are not confirmed debt.
+Missing rental starts may indicate incomplete data.
+Numerical values originate from SQL results.
+
+END OF REPORT
+
+Report saved: C:\Users\user\OneDrive\Desktop\CityFurnish_Automation\Reports\Executive_Summary_2026-11-15.txt
+Summary generation completed successfully
+Automation finished: 09/12/2026 19:44:22.35
+
+========================================
+Automation started: 09/12/2026 19:46:55.45
+========================================
+Step 1: Generating weekly SQL KPIs
+Database connected successfully
+Latest payment date: 2026-11-15
+Reporting start: 2026-11-09
+Reporting end: 2026-11-15
+
+Weekly Business KPIs
+week_start : 2026-11-09
+week_end : 2026-11-15
+collected_revenue : 28974.0
+failed_payment_value : 5496.0
+payment_success_rate : 86.67
+wow_revenue_growth : -4.28
+new_rentals : 0
+active_rentals : 237
+rental_closures : 19
+post_closure_payment_rate : 36.67
+new_customers : 0
+paying_customers : 25
+
+Starting data validation...
+Payment count validation passed
+Financial reconciliation passed
+Duplicate payment validation passed
+Master view reconciliation passed
+Payment success rate validation passed
+WARNING: Reporting cutoff inferred from payment dates. Source coverage has not been independently confirmed.
+WARNING: No recent rental starts recorded. Verify rental export completeness.
+
+All implemented KPI checks passed
+Database connection closed
+CSV report created: C:\Users\user\OneDrive\Desktop\CityFurnish_Automation\Reports\Weekly_KPIs_2026-11-15.csv
+JSON report created: C:\Users\user\OneDrive\Desktop\CityFurnish_Automation\Reports\Weekly_KPIs_2026-11-15.json
+
+Automation completed successfully!
+Step 2: Generating AI executive summary
+Reading: Weekly_KPIs_2026-11-15.json
+KPI validation status: PASSED
+Generating local AI recommendations...
+
+Raw AI response:
+{
+    "action_ids": [
+        "PAYMENT_RECOVERY",
+        "REVENUE_REVIEW",
+        "RENTAL_RENEWAL"
+    ]
+}
+AI response validation passed
+
+CITYFURNISH - WEEKLY BUSINESS REVIEW
+==================================================
+Reporting start: 2026-11-09
+Reporting end: 2026-11-15
+Generation mode: Local AI - Ollama Qwen 2.5
+
+WEEKLY BUSINESS KPIs
+--------------------------------------------------
+Collected Revenue: INR 28,974.00
+Failed Payment Value: INR 5,496.00
+Payment Success Rate: 86.67%
+Wow Revenue Growth: -4.28%
+New Rentals: 0
+Active Rentals: 237
+Rental Closures: 19
+Post Closure Payment Rate: 36.67%
+New Customers: 0
+Paying Customers: 25
+
+DATA QUALITY WARNINGS
+--------------------------------------------------
+- Reporting cutoff inferred from payment dates. Source coverage has not been independently confirmed.
+- No recent rental starts recorded. Verify rental export completeness.
+
+RECOMMENDED BUSINESS ACTIONS
+--------------------------------------------------
+1. Reconcile failed payments against invoices and identify eligible recovery cases.
+2. Investigate weekly revenue changes.
+3. Review rental closures and renewal opportunities.
+
+IMPORTANT LIMITATIONS
+Failed payment amounts are not confirmed debt.
+Missing rental starts may indicate incomplete data.
+Numerical values originate from SQL results.
+
+END OF REPORT
+
+Report saved: C:\Users\user\OneDrive\Desktop\CityFurnish_Automation\Reports\Executive_Summary_2026-11-15.txt
+Summary generation completed successfully
+Automation finished: 09/12/2026 19:47:04.73
